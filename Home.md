@@ -6,5 +6,8 @@ The aim of this project was to create a simple web app to allow friends to play 
 
 List of API routes available.
 
+## [Database Schema](https://github.com/rollingferret/peterpoker/wiki/Database-Schema)
+The schema to our database.
+
 ## [User Stories](https://github.com/rollingferret/peterpoker/wiki/User-Stories)
 List of functionalities that users would expect to see in our app. 
