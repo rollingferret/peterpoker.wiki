@@ -12,3 +12,6 @@ List of functionalities that users would expect to see in our app.
 
 ## [Feature List](https://github.com/rollingferret/peterpoker/wiki/Feature-List)
 List of features needed for the minimum viable product. 
+
+## [Wireframe](https://github.com/rollingferret/peterpoker/wiki/Wireframe)
+Current wireframe, work in progress.
