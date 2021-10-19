@@ -9,3 +9,6 @@ The schema to our database.
 
 ## [User Stories](https://github.com/rollingferret/peterpoker/wiki/User-Stories)
 List of functionalities that users would expect to see in our app. 
+
+## [Feature List](https://github.com/rollingferret/peterpoker/wiki/Feature-List)
+List of features needed for the minimum viable product. 
